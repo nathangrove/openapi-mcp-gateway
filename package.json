@@ -1,0 +1,33 @@
+{
+  "name": "openapi-mcp-gateway",
+  "version": "1.0.0",
+  "description": "MCP server that exposes OpenAPI endpoints as LLM tools",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "openapi-mcp-gateway": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "swagger",
+    "openapi",
+    "api",
+    "gateway"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  }
+}

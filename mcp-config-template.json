@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "openapi-gateway": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/openapi-mcp-gateway/build/index.js"
+      ],
+      "env": {
+        "OPENAPI_SERVER_HOST": "https://your-api-server.com",
+        "OPENAPI_ROUTE": "/swagger.json"
+      }
+    }
+  }
+}
