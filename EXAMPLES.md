@@ -59,3 +59,26 @@ After configuration, you'll have access to tools like:
 - `deletePet` - Deletes a pet
 - `findPetsByStatus` - Finds Pets by status
 - And many more...
+
+## Testing with Xquik
+
+Xquik publishes an OpenAPI 3.1 spec for X/Twitter automation, trends, tweet
+search, media, monitor, and webhook workflows. It uses an API key in the
+`x-api-key` header.
+
+```json
+{
+  "mcpServers": {
+    "xquik": {
+      "command": "node",
+      "args": ["/path/to/openapi-mcp-gateway/build/index.js"],
+      "env": {
+        "OPENAPI_SERVER_HOST": "https://xquik.com",
+        "OPENAPI_ROUTE": "/openapi.json",
+        "OPENAPI_API_KEY": "your-api-key",
+        "OPENAPI_API_KEY_HEADER": "x-api-key"
+      }
+    }
+  }
+}
+```
